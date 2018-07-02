@@ -1,27 +1,6 @@
 
 # Components
 
-### Chat Features 
-	Grab some open source solution first or maybe roll our own
-	Facebook login, potentially use Facebook chat
-		Ability to add friends 
-
-### Events
-	Keep events within the app for user retention
-	Calendar and have events mapped to dates
-
-	Event Model
-		Name
-		Date
-		Description
-		Organizer
-		Coaches Involved
-		Cost
-		Dropzone Location
-		Number of People 
-
-
-
 ## Create Map Component
 - [ ] Create base U.S. Map component 
 	State: List of Dropzones
@@ -62,6 +41,25 @@
 	Preferred flying style - (Acrobatics, Performance, Flocking, XRW) - checkboxes
 	Coach - Boolean 
 
+
+## Events
+	Keep events within the app for user retention
+	Calendar and have events mapped to dates
+
+	### Event Model
+		Name
+		Date
+		Description
+		Organizer
+		Coaches Involved
+		Cost
+		Dropzone Location
+		Number of People 
+
+## Chat Features 
+	Grab some open source solution first or maybe roll our own
+	Facebook login, potentially use Facebook chat
+		Ability to add friends 
 
 ## NewUser
 	State: keep track of form fields, submit handlers provided by User

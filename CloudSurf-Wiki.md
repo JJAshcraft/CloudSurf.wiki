@@ -12,7 +12,7 @@
 	SVG
 	
 ## Create Dropzone Profile Component
-- [x] Create placeholder data on Firebase for DropZones, see example below
+- [x] Create a key called `dropzones` that will return in the format below:
 - [ ] Create dropzone profile components, based on places api json file.
 - [ ] Add additional fields to data, based on input values below.
 	State: Dropzone data from Places API

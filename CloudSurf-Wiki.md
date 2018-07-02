@@ -43,7 +43,7 @@
 
 ## Create Sub Component List of Users
 - [ ] Separate list (List of Wingsuiters) from /users/ on firebase
-- [x] Create a key called `users` that will return dummy data of users in this format:
+- [x] Create a key called `users` that will format:
 ```
 "users" : [ {
     "id":"1",

@@ -34,6 +34,26 @@
 
 ## Create Sub Component List of Users
 - [ ] Separate list (List of Wingsuiters) from /users/ on firebase
+- [x] Create a key called `users` that will return dummy data of users in this format:
+```
+"users" : [ {
+    "id":"1",
+    "email" : "marisolbowers@zenthall.com",
+    "flyingStyle" : [ "acro", "perf", "flock", "xrw" ],
+    "homeDropZone" : "Oregon",
+    "isCoach" : 0,
+    "name" : "Marisol Bowers",
+    "phoneNumber" : "+1 (934) 409-2480",
+    "state" : "Mississippi",
+    "suitType" : 1
+  }, {
+    "id":"2",
+    "email" : "wilcoxnorris@zenthall.com",
+    "flyingStyle" : [ "acro", "perf", "flock", "xrw" ],
+    "homeDropZone" : "Maryland",
+  :
+  :
+```
 
 
 ## Create User Profile Component

@@ -15,12 +15,15 @@
 - [ ] Create dropzone profile components, based on places api json file.
 - [ ] Add additional fields to data, based on input values below.
 	State: Dropzone data from Places API
-	Name,
-	Location,
-	Contact Info
-	Profile photo
-	Hours
-	Sub Component List of Users
+	{ name: '', 
+          address: '',
+          lat: '',
+          long: '',
+          website: '',
+          phone: '',
+          googlePlacesId: '',
+          photoURL: ''
+         }
 
 
 

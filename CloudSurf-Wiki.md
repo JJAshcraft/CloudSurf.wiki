@@ -17,17 +17,26 @@
 - [ ] Add additional fields to data, based on input values below.
 	State: Dropzone data from Places API
 ```
-{
+  "dropzones" :[ {
+    "id":"d1",
     "name" : "Florida Skydiving Center",
     "address": "440 S Airport Rd, Lake Wales, FL 33859, USA",
     "lat":"27.897454",
-    "long":"-81.61841452010728",
+    "lng":"-81.61841452010728",
     "phone": "(813)783-9399",
     "web": "http://floridaskydiving.com/ ",
     "googlePlacesId": "ChIJ9X7mBSQP3YgRlSH1LSob9Nc",
     "photoURL": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=550&photoreference=CmRaAAAAR_-TIhFTPgSD-X12VIj671pDm_URgjMDCRswBeyvyAq7Oc_AGiC9M6zWmcfx2T1FGeJdWuS1L0k3w9JzuLNF-sQJyEaZ3xGNaoVCab6ljWOJ46lxa2TRQf2XDUX8x3YSEhAw74FyWRfIH4HxQ44X2lTTGhQPzh4uBTfOY0IXzXcHiwt80T-ftw&key=AIzaSyCiLnAnf7lO4xjE_s2mVKRqPDHwK6mWeXw",
-    "usersIds": ["1", "2"]
-  }
+    "usersIds": ["1", "2"],
+    "rating":"5"
+  }, {
+    "id":"d2",
+    "name" : "Skydive Monterey Bay",
+    "address": "3261 Imjin Road, Marina, CA 93933 ",
+    "lat":"36.6818783",
+    "lng":"-121.7623475",
+   :
+   :
 ```
 
 

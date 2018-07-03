@@ -27,7 +27,7 @@
     "web": "http://floridaskydiving.com/ ",
     "googlePlacesId": "ChIJ9X7mBSQP3YgRlSH1LSob9Nc",
     "photoURL": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=550&photoreference=CmRaAAAAR_-TIhFTPgSD-X12VIj671pDm_URgjMDCRswBeyvyAq7Oc_AGiC9M6zWmcfx2T1FGeJdWuS1L0k3w9JzuLNF-sQJyEaZ3xGNaoVCab6ljWOJ46lxa2TRQf2XDUX8x3YSEhAw74FyWRfIH4HxQ44X2lTTGhQPzh4uBTfOY0IXzXcHiwt80T-ftw&key=AIzaSyCiLnAnf7lO4xjE_s2mVKRqPDHwK6mWeXw",
-    "usersIds": ["1", "2"],
+    "userIds": ["1", "2"],
     "rating":"5"
   }, {
     "id":"d2",
